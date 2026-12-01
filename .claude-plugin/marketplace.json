@@ -57,6 +57,23 @@
         "sqlite",
         "mcp"
       ]
+    },
+    {
+      "name": "reverie",
+      "source": {
+        "source": "github",
+        "repo": "starside-io/reverie"
+      },
+      "description": "A local-first memory library: remember, recall and browse what matters across sessions, on shelves in time order, cross-referenced by tag, with drafts from any model that wait in review",
+      "license": "Apache-2.0",
+      "homepage": "https://starside.io/projects/reverie",
+      "keywords": [
+        "memory",
+        "recall",
+        "local-first",
+        "sqlite",
+        "mcp"
+      ]
     }
   ]
 }
